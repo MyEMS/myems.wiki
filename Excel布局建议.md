@@ -6,8 +6,7 @@ ws.row_dimensions[1].height = 102
 for i in range(2, 2000 + 1):
     ws.row_dimensions[i].height = 42
 ```
-### 2. 将Alignment对象的wrap_text设置为True，就可以实现文字换行，如果文字换行后超过行高你通过 ws.row_dimensions[行号].height设置行高，建议60
-列宽设置
+### 2. 将Alignment对象的wrap_text设置为True，就可以实现文字换行，如果文字换行后超过行高你通过 ws.row_dimensions[行号].height设置行高，建议60，列宽设置
 ```
 # Col width
 ws.column_dimensions['A'].width = 1.5
